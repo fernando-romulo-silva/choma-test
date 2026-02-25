@@ -1,0 +1,8 @@
+{
+  "timestamp": "24-02-2026 18:04:32",
+  "code": 404,
+  "status": "NOT_FOUND",
+  "errors": [
+    "Apolicy with ID '10' not found"
+  ]
+}
