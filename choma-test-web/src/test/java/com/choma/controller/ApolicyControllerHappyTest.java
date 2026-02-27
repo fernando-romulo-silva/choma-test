@@ -46,13 +46,13 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 class ApolicyControllerHappyTest {
 
     @Autowired
-    protected ObjectMapper mapper;
+    ObjectMapper mapper;
 
     @Autowired
-    private MockMvc mockMvc;
+    MockMvc mockMvc;
 
     @MockitoBean
-    private ApolicyService service;
+    ApolicyService service;
 
     @Test
     @Order(1)
